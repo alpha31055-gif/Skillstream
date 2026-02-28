@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillStream | Freelance Services Marketplace</title>
+    <meta name="description"
+        content="Find the perfect freelance services for your business. From video editing to photo retouching and guest posting.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header id="header">
+        <nav class="container">
+            <div class="logo">
+                <span class="logo-text">Skill<span>Stream</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#categories">Explore</a></li>
+                <li><a href="#why-us">Why SkillStream</a></li>
+                <li><a href="#">Become a Seller</a></li>
+                <li><a href="#">Sign In</a></li>
+                <li><a href="#" class="btn-join">Join</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>Find the perfect <span>freelance</span> services for your business</h1>
+                <div class="search-container">
+                    <input type="text" id="service-search" placeholder='Try "video editing"'>
+                    <button class="btn-search">Search</button>
+                </div>
+                <div class="popular-tags">
+                    <span>Popular:</span>
+                    <a href="#">Video Editing</a>
+                    <a href="#">Photo Retouching</a>
+                    <a href="#">Guest Posting</a>
+                    <a href="#">Logo Design</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trusted By Section -->
+        <section class="trusted-by">
+            <div class="container">
+                <p>Trusted by:</p>
+                <div class="brand-logos">
+                    <span class="brand">Meta</span>
+                    <span class="brand">Google</span>
+                    <span class="brand">Netflix</span>
+                    <span class="brand">P&G</span>
+                    <span class="brand">PayPal</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section id="categories" class="categories container">
+            <h2 class="section-title">Popular Professional Services</h2>
+            <div class="category-grid">
+                <div class="category-card" data-category="video">
+                    <div class="card-image"><img src="assets/cat-video.png" alt="Video Editing"></div>
+                    <div class="card-content">
+                        <h3>Video Editing</h3>
+                        <p>Tell your story through cinematic edits</p>
+                    </div>
+                </div>
+                <div class="category-card" data-category="photo">
+                    <div class="card-image"><img
+                            src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?auto=format&fit=crop&w=800&q=80"
+                            alt="Photo Editing"></div>
+                    <div class="card-content">
+                        <h3>Photo Retouching</h3>
+                        <p>Perfect photos for your brand</p>
+                    </div>
+                </div>
+                <div class="category-card" data-category="guest-post">
+                    <div class="card-image"><img
+                            src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=800&q=80"
+                            alt="Guest Posting"></div>
+                    <div class="card-content">
+                        <h3>Guest Posting</h3>
+                        <p>Boost your SEO with high-quality links</p>
+                    </div>
+                </div>
+                <div class="category-card" data-category="design">
+                    <div class="card-image"><img
+                            src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80"
+                            alt="Graphic Design"></div>
+                    <div class="card-content">
+                        <h3>Graphic Design</h3>
+                        <p>Visual designs that captivate</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="why-us">
+            <div class="container">
+                <h2 class="section-title">Why choose <span>SkillStream?</span></h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                        <h3>The best for every budget</h3>
+                        <p>Find high-quality services at every price point. No hourly rates, just project-based pricing.
+                        </p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-check-circle"></i></div>
+                        <h3>Quality work done quickly</h3>
+                        <p>Find the right freelancer to begin working on your project within minutes.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h3>Protected payments, every time</h3>
+                        <p>Always know what you'll pay upfront. Your payment isn't released until you approve the work.
+                        </p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                        <h3>24/7 support</h3>
+                        <p>Questions? Our round-the-clock support team is available to help anytime, anywhere.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Gigs -->
+        <section class="featured-gigs container">
+            <h2 class="section-title">Featured Services</h2>
+            <div class="gig-grid" id="gig-container">
+                <!-- Gigs will be dynamic -->
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">What our <span>clients</span> say</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"SkillStream has revolutionized how we hire freelancers. The quality of video editing we
+                            received was beyond expectations."</p>
+                        <div class="client-info">
+                            <div class="client-avatar"></div>
+                            <div>
+                                <h4>David Miller</h4>
+                                <span>CEO, TechFlow</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"The guest posting services here helped our SEO rankings jump to the first page. Highly
+                            recommended for any serious business."</p>
+                        <div class="client-info">
+                            <div class="client-avatar"></div>
+                            <div>
+                                <h4>Sarah Williams</h4>
+                                <span>Marketing Director, BrightEdge</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <div class="logo">
+                        <span class="logo-text">Skill<span>Stream</span></span>
+                    </div>
+                    <p>SkillStream is the leading platform for freelancers and businesses to connect and grow together.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="#">Video Editing</a></li>
+                        <li><a href="#">Photo Retouching</a></li>
+                        <li><a href="#">SEO & Guest Posting</a></li>
+                        <li><a href="#">Graphic Design</a></li>
+                        <li><a href="#">Writing & Translation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>About</h3>
+                    <ul>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press & News</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help & Support</a></li>
+                        <li><a href="#">Trust & Safety</a></li>
+                        <li><a href="#">Selling on SkillStream</a></li>
+                        <li><a href="#">Buying on SkillStream</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SkillStream Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
